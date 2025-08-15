@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/reps_todo/static/css/main.10c7aee8.css",
+    "main.js": "/reps_todo/static/js/main.00089dfd.js",
+    "static/js/453.7c2f868a.chunk.js": "/reps_todo/static/js/453.7c2f868a.chunk.js",
+    "index.html": "/reps_todo/index.html",
+    "main.10c7aee8.css.map": "/reps_todo/static/css/main.10c7aee8.css.map",
+    "main.00089dfd.js.map": "/reps_todo/static/js/main.00089dfd.js.map",
+    "453.7c2f868a.chunk.js.map": "/reps_todo/static/js/453.7c2f868a.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.10c7aee8.css",
+    "static/js/main.00089dfd.js"
+  ]
+}
